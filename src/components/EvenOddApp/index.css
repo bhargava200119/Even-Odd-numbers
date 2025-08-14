@@ -1,0 +1,51 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #f1f5f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+}
+
+.card-conatiner {
+  background-image: linear-gradient(to bottom, #ff6e7f, #bfe9ff);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Roboto';
+  border-radius: 10px;
+  padding: 20px;
+}
+.count-heading {
+  font-size: 32px;
+  color: #2d3a35;
+}
+
+.count-type {
+  font-size: 20px;
+  font-weight: 500;
+  color: #2d3a35;
+}
+
+.increment-button {
+  background-color: #ffffff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+.increment-button:hover {
+  background-color: #0056b3;
+}
+
+.hint-text {
+  color: #555;
+  font-size: 12px;
+  margin-top: 8px;
+}
